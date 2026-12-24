@@ -10,6 +10,7 @@ if(/^geeta-with-krishna(-ayushsahoo2000-5300)?\.vercel\.app$/.test(location.host
 </script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="only light">
+<meta name="theme-color" content="#F9BD51">
 <title>Gita Verse</title>
 <link rel="manifest" href="/manifest.webmanifest">
 <script>
@@ -411,7 +412,10 @@ button{cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}i
 .auth-brand-mark{background:#fffcf5;box-shadow:0 4px 12px #7d4a1726}.auth-brand-mark img{width:82%;height:82%;object-fit:contain;display:block}
 /* App layout (Android app only, html.app-mode) */
 .tabbar{display:none}
-html.app-mode,html.app-mode body{touch-action:pan-x pan-y}
+html.app-mode,html.app-mode body{touch-action:pan-x pan-y;overscroll-behavior-y:contain}
+html.app-mode .app{min-height:100dvh}
+html.app-mode button,html.app-mode .tabbar,html.app-mode .topbar,html.app-mode .topic,html.app-mode .chapter-card,html.app-mode .chapter-item,html.app-mode .verse-link{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+html.app-mode .home .app-legal-links{display:none}
 html.app-mode .topbar .nav{display:none}
 html.app-mode .topbar{padding:10px 14px 9px;border-radius:0 0 20px 20px}
 html.app-mode .toprow{gap:8px}
